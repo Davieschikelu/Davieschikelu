@@ -12,21 +12,21 @@
 
 ---
 
-## 🧑‍💻 About me
+##  About me
 
-- 🏋️ Built **[Clip to Plan](https://clip-to-plan.vercel.app)**, an AI fitness app that turns a workout video into a weekly training plan, with set logging, rest timers, streaks and calendar export
-- 💸 Built **[SpendWise](https://expense-tracker-beta-three-82.vercel.app)**, a full-stack expense tracker for tracking spending, setting budgets and seeing where your money goes
-- 🚧 Currently working on **Vibezcon** (more coming soon)
-- 🔭 Also building **NovaMart**, a full-stack ecommerce platform with payments, auth and an admin dashboard
-- 🎂 Shipped **Dominion Cakes & Treats**, a live ordering site for a home bakery in Abuja
-- ☁️ Learning **cloud engineering**: deployment, CI/CD, databases and infrastructure
-- 🤝 Open to collaborating on web projects and internships
-<!-- - 📫 Reach me at: your-email@example.com -->
-<!-- - 💼 LinkedIn: https://www.linkedin.com/in/your-profile -->
+-  Built **[Clip to Plan](https://clip-to-plan.vercel.app)**, an AI fitness app that turns a workout video into a weekly training plan, with set logging, rest timers, streaks and calendar export
+-  Built **[SpendWise](https://expense-tracker-beta-three-82.vercel.app)**, a full-stack expense tracker for tracking spending, setting budgets and seeing where your money goes
+-  Currently working on **Vibezcon** (more coming soon)
+-  Also building **NovaMart**, a full-stack ecommerce platform with payments, auth and an admin dashboard
+-  Shipped **Dominion Cakes & Treats**, a live ordering site for a home bakery in Abuja
+-  Learning **cloud engineering**: deployment, CI/CD, databases and infrastructure
+-  Open to collaborating on web projects and internships
+<!-- -  Reach me at: your-email@example.com -->
+<!-- -  LinkedIn: https://www.linkedin.com/in/your-profile -->
 
-## 🚀 Featured projects
+##  Featured projects
 
-### 🏋️ [Clip to Plan](https://clip-to-plan.vercel.app)
+###  [Clip to Plan](https://clip-to-plan.vercel.app)
 Feed it a workout video and it builds a weekly training plan, then schedules it day by day. Swap any exercise between gym and home versions, log every set with weights and reps, use the built-in rest timer, track streaks on a 12-week history grid, and export your plan to your calendar.
 
 `JavaScript` `HTML` `CSS` `AI (Claude / Gemini)` `Vercel Functions` · [Live app](https://clip-to-plan.vercel.app) · [Code](https://github.com/Davieschikelu/clip-to-plan)
